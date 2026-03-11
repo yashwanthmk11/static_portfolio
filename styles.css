@@ -1,0 +1,23 @@
+body{
+font-family: Arial;
+margin:0;
+background:#111;
+color:white;
+}
+
+header{
+text-align:center;
+padding:40px;
+background:#000;
+}
+
+section{
+padding:40px;
+}
+
+.project{
+background:#222;
+padding:20px;
+margin-top:10px;
+border-radius:10px;
+}
